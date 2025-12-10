@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "390931375082",
+    "firebase_url": "https://post8206-e1163-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "post8206-e1163",
+    "storage_bucket": "post8206-e1163.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:390931375082:android:13885e5dd19a527bb48893",
+        "android_client_info": {
+          "package_name": "com.example.post8_206"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkwfdc3k3PnQUrC4XCIwX2_DPPxaboOa4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
